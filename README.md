@@ -9,18 +9,4 @@ Technologies Used
 - HTML5
 - CSS3
 
-What I Learned
-
-- HTML fundamentals
-- CSS basics and styling
-- CSS selectors and properties
-- Box model
-- Flexbox layouts
-- CSS Grid layouts
-- Responsive web design
-- Positioning elements
-- Buttons, images, and text styling
-- Website layouts and components
-- Recreating real-world websites
-
 
