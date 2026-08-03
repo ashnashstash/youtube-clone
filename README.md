@@ -11,7 +11,7 @@ Technologies Used
 
 ## Credits
 
-Inspired by SuperSimpleDev JavaScript course.
+Inspired by SuperSimpleDev HTML/CSS course.
 
 
 
